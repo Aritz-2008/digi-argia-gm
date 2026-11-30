@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Autor/a** | _Nombre y apellidos_ |
-| **Web publicada** | _https://tuusuario.github.io/instalacion-conectada-tunombre/_ |
+| **Autor/a** | Aritz Arteaga |
+| **Web publicada** | https://aritz-2008.github.io/digi-argia-gm/ |
 | **Mis tecnologías (Sprint 4)** | _..._ |
 
 ## La nube en mi vida (Sprint 0)

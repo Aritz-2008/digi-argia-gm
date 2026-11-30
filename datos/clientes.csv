@@ -1,0 +1,7 @@
+id,cliente,tipo,municipio,potencia_contratada_kw,servicio_monitorizacion
+1,Panadería Industrial Gorbeia,Industria alimentaria,Zeanuri,80,Sí (piloto)
+2,Comunidad de vecinos Indautxu 12,Comunidad de propietarios,Bilbao,30,No
+3,Talleres Zubiaur,Taller mecánico,Basauri,55,No
+4,Colegio San Fermín,Centro educativo,Getxo,120,No
+5,Bodega Txakoli Arratia,Bodega,Igorre,45,No
+6,Oficinas Abando Center,Oficinas,Bilbao,90,No

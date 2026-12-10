@@ -3,32 +3,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ARGIA Instalación Conectada</title>
-  <!-- Tailwind CSS (estilos) desde la nube (CDN) -->
+  <meta name="description" content="ARGIA Instalaciones Eléctricas: instalaciones, mantenimiento y mantenimiento conectado.">
+  <title>ARGIA Instalación Conectada | Inicio</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
-
-  <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-800">
   <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="font-bold text-lg">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+      <a href="index.html" class="text-lg font-bold">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
+      <nav class="hidden flex-wrap gap-x-5 gap-y-2 text-sm text-slate-200 md:flex" aria-label="Menú principal">
+        <a class="hover:text-amber-300" href="index.html" aria-current="page">Inicio</a>
+        <a class="hover:text-amber-300" href="nube.html">La nube</a>
+        <a class="hover:text-amber-300" href="partes.html">Partes</a>
+        <a class="hover:text-amber-300" href="instalacion.html">Instalación conectada</a>
+        <a class="hover:text-amber-300" href="tecnologias.html">Tecnologías</a>
+        <a class="hover:text-amber-300" href="propuesta.html">Propuesta</a>
+      </nav>
+      <details class="relative md:hidden">
+        <summary class="cursor-pointer rounded border border-slate-500 px-3 py-2 text-sm">☰ Menú</summary>
+        <nav class="absolute right-0 z-10 mt-2 grid min-w-52 gap-1 rounded bg-slate-800 p-3 text-sm shadow-lg" aria-label="Menú móvil">
+          <a class="rounded px-3 py-2 hover:bg-slate-700" href="index.html">Inicio</a>
+          <a class="rounded px-3 py-2 hover:bg-slate-700" href="nube.html">La nube</a>
+          <a class="rounded px-3 py-2 hover:bg-slate-700" href="partes.html">Partes</a>
+          <a class="rounded px-3 py-2 hover:bg-slate-700" href="instalacion.html">Instalación conectada</a>
+          <a class="rounded px-3 py-2 hover:bg-slate-700" href="tecnologias.html">Tecnologías</a>
+          <a class="rounded px-3 py-2 hover:bg-slate-700" href="propuesta.html">Propuesta</a>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
-    <p class="uppercase tracking-widest text-sm text-slate-500">Instalaciones eléctricas desde 2001</p>
-    <h1 class="text-4xl font-bold mt-2">Bienvenido a la instalación conectada de ARGIA</h1>
-    <p class="mt-4 text-lg text-slate-600 max-w-2xl">
-      Esta web mostrará cómo la nube y las tecnologías digitales ayudan a una empresa instaladora:
-      partes de intervención digitales, cuadros eléctricos conectados y propuestas de mejora.
-    </p>
-    <p class="mt-8 text-xs text-slate-400">Página provisional de la plantilla de clase.</p>
+  <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:py-16">
+    <section class="grid items-center gap-8 rounded-2xl bg-slate-900 px-6 py-10 text-white sm:px-10 sm:py-14 lg:grid-cols-5">
+      <div class="lg:col-span-3">
+        <p class="font-semibold uppercase tracking-widest text-amber-300">Instalaciones eléctricas desde 2001</p>
+        <h1 class="mt-3 max-w-3xl text-3xl font-bold leading-tight sm:text-5xl">Instalaciones seguras. Mantenimiento conectado.</h1>
+        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-slate-200">
+          Somos ARGIA Instalaciones Eléctricas S.L., una empresa instaladora y mantenedora de Bizkaia.
+          Ayudamos a hogares, comercios e industrias a cuidar sus instalaciones y a conocer mejor su consumo.
+        </p>
+        <a href="instalacion.html" class="mt-7 inline-block rounded-lg bg-amber-400 px-5 py-3 font-bold text-slate-950 hover:bg-amber-300">Conoce el mantenimiento conectado</a>
+      </div>
+      <div class="mx-auto w-full max-w-sm lg:col-span-2" role="img" aria-label="Ilustración de un cuadro eléctrico conectado a un sistema de monitorización">
+        <svg viewBox="0 0 320 240" class="h-auto w-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="14" y="12" width="292" height="216" rx="22" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+          <path d="M66 51h92v139H66z" fill="#0f172a" stroke="#94a3b8" stroke-width="3"/>
+          <path d="M78 64h68v111H78z" fill="#334155"/>
+          <path d="M93 83h13v42H93zM119 83h13v42h-13zM93 137h13v24H93zM119 137h13v24h-13z" fill="#fbbf24"/>
+          <circle cx="139" cy="181" r="4" fill="#34d399"/>
+          <path d="M184 76h82v50h-82z" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+          <path d="M198 112l15-14 12 8 21-19" fill="none" stroke="#34d399" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+          <path d="M184 151h82" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M184 166h56" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M159 100h25M159 158h25" stroke="#fbbf24" stroke-dasharray="4 6" stroke-width="3"/>
+          <path d="M45 37l-9 16h10l-6 13 19-21H48l7-8z" fill="#fbbf24"/>
+          <circle cx="260" cy="48" r="8" fill="#34d399"/>
+          <circle cx="280" cy="48" r="4" fill="#38bdf8"/>
+        </svg>
+        <p class="mt-2 text-center text-sm text-slate-300">Cuadro eléctrico · medición · aviso</p>
+      </div>
+    </section>
+
+    <section class="py-12" aria-labelledby="servicios-titulo">
+      <p class="font-semibold uppercase tracking-widest text-amber-700">Qué hacemos</p>
+      <h2 id="servicios-titulo" class="mt-2 text-2xl font-bold sm:text-3xl">Servicios eléctricos para cada instalación</h2>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="text-lg font-bold">Instalaciones de baja tensión</h3>
+          <p class="mt-2 text-slate-600">Montaje y mejora de instalaciones en viviendas, comercios, naves e industrias.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="text-lg font-bold">Mantenimiento y averías</h3>
+          <p class="mt-2 text-slate-600">Revisión de cuadros eléctricos, mantenimiento preventivo y reparación de averías.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="text-lg font-bold">Eficiencia y nuevas soluciones</h3>
+          <p class="mt-2 text-slate-600">Iluminación LED, puntos de recarga para vehículos eléctricos y autoconsumo fotovoltaico.</p>
+        </article>
+        <article class="rounded-xl border border-amber-300 bg-amber-50 p-5 shadow-sm sm:col-span-2 lg:col-span-3">
+          <h3 class="text-lg font-bold">Nuevo: mantenimiento conectado</h3>
+          <p class="mt-2 text-slate-700">Analizamos datos de sensores para detectar señales de alerta, planificar revisiones y ayudar a entender el consumo. En la panadería piloto se registran valores eléctricos y temperatura de bornes cada 15 minutos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="border-t border-slate-200 py-10" aria-labelledby="clientes-titulo">
+      <p class="font-semibold uppercase tracking-widest text-amber-700">Confían en ARGIA</p>
+      <h2 id="clientes-titulo" class="mt-2 text-2xl font-bold sm:text-3xl">Nuestros clientes</h2>
+      <p class="mt-2 text-slate-600">Algunos ejemplos de clientes de distintos sectores.</p>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-xl border border-slate-200 bg-white p-5">
+          <h3 class="font-bold">Panadería Industrial Gorbeia</h3>
+          <p class="mt-2 text-slate-600">Industria alimentaria · Zeanuri</p>
+          <p class="mt-1 text-sm text-slate-500">80 kW contratados · Cliente piloto monitorizado</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-5">
+          <h3 class="font-bold">Comunidad de vecinos Indautxu 12</h3>
+          <p class="mt-2 text-slate-600">Comunidad de propietarios · Bilbao</p>
+          <p class="mt-1 text-sm text-slate-500">30 kW contratados</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-5">
+          <h3 class="font-bold">Talleres Zubiaur</h3>
+          <p class="mt-2 text-slate-600">Taller mecánico · Basauri</p>
+          <p class="mt-1 text-sm text-slate-500">55 kW contratados</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-5">
+          <h3 class="font-bold">Colegio San Fermín</h3>
+          <p class="mt-2 text-slate-600">Centro educativo · Getxo</p>
+          <p class="mt-1 text-sm text-slate-500">120 kW contratados</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-5">
+          <h3 class="font-bold">Bodega Txakoli Arratia</h3>
+          <p class="mt-2 text-slate-600">Bodega · Igorre</p>
+          <p class="mt-1 text-sm text-slate-500">45 kW contratados</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-5">
+          <h3 class="font-bold">Oficinas Abando Center</h3>
+          <p class="mt-2 text-slate-600">Oficinas · Bilbao</p>
+          <p class="mt-1 text-sm text-slate-500">90 kW contratados</p>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
+  <footer class="bg-slate-900 px-4 py-6 text-center text-sm text-slate-300">
     ARGIA Instalaciones Eléctricas S.L. · Empresa ficticia con fines educativos
   </footer>
 </body>
